@@ -1,0 +1,20 @@
+{
+  "name": "y2bverse-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Y2BVERSE backend",
+  "main": "src/server.js",
+  "scripts": {
+    "db:migrate": "sequelize-cli db:migrate",
+    "db:migrate:undo": "sequelize-cli db:migrate:undo",
+    "db:test": "node src/scripts/test-database-connection.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mysql2": "^3.14.0",
+    "sequelize": "^6.37.5"
+  },
+  "devDependencies": {
+    "sequelize-cli": "^6.6.3"
+  }
+}
