@@ -5,12 +5,15 @@
   "description": "Y2BVERSE backend",
   "main": "src/server.js",
   "scripts": {
+    "start": "node src/server.js",
     "db:migrate": "sequelize-cli db:migrate",
     "db:migrate:undo": "sequelize-cli db:migrate:undo",
-    "db:test": "node src/scripts/test-database-connection.js"
+    "db:test": "node src/scripts/test-database-connection.js",
+    "test": "node --test tests/*.test.js"
   },
   "dependencies": {
     "dotenv": "^16.4.7",
+    "express": "^5.3.0",
     "mysql2": "^3.14.0",
     "sequelize": "^6.37.5"
   },
